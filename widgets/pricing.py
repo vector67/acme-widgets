@@ -1,7 +1,7 @@
 MAX_PCT = 100
 
 
-def total_price(items):
+def sum_order(items):
     return sum(item["price"] * item["qty"] for item in items)
 
 
