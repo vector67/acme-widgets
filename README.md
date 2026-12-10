@@ -8,3 +8,5 @@ invoicing library for the fictional Acme Widgets; nothing here is real.
 Run the tests with `make test`.
 
 Pricing helpers live in widgets/pricing.py.
+
+Rewritten by hand on the alt history.
