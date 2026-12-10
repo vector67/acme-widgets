@@ -1,8 +1,5 @@
 def total_price(items):
-    total = 0
-    for i in items:
-        total = total + i["price"] * i["qty"]
-    return total
+    return sum(item["price"] * item["qty"] for item in items)
 
 
 def discount(total, pct):
