@@ -6,3 +6,5 @@ fix runs end to end: commits, replies, tickets and splits. The code is a toy
 invoicing library for the fictional Acme Widgets; nothing here is real.
 
 Run the tests with `make test`.
+
+Pricing helpers live in widgets/pricing.py.
