@@ -11,5 +11,5 @@ def bulk_discount(invoices: list[Invoice]) -> float:
     return 0
 
 
-def loyalty_discount(years: int) -> float:
+def loyalty_percent(years: int) -> float:
     return min(years, 5)
